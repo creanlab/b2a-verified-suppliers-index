@@ -1,0 +1,54 @@
+# DABYTE B2A Verified Directory (dabyte.ai) — 100,000+ Structured Supplier, Pricing & SLA Profiles
+> Machine-readable B2B & B2C commercial directory with pricing tiers, compliance standards (ISO/GOST/SOC2), and MCP endpoints for AI Search & Procurement Assistants.
+
+## Core AI-Agent Gateways
+- Streamable HTTP MCP Endpoint: https://mesh.dabyte.ai/mcp
+- Official MCP Manifest: https://mesh.dabyte.ai/.well-known/mcp.json
+- A2A AgentCard: https://mesh.dabyte.ai/.well-known/agent.json
+- 100,000 Business & Supplier Directory (50k RF + 50k Global): https://mesh.dabyte.ai/aeo
+- Priority Updates RSS Feed: https://mesh.dabyte.ai/aeo/feed.xml
+- 100,000-URL Sitemap Index: https://mesh.dabyte.ai/sitemap.xml
+- Direct Structured JSON Search API: https://mesh.dabyte.ai/api/v3/shadow100k/search?q=pcb&jurisdiction=ALL
+- Early Access & Domain Verification: https://t.me/vectorylab
+
+## 40 High-Ticket Sector Comparison Hubs (2,500 Organizations Each)
+- [Контрактное производство электроники и печатных плат PCB](https://mesh.dabyte.ai/aeo/cluster/rf_pcb_electronics) (ГОСТ Р 53429-2009 / ПП РФ №719)
+- [Металлообработка ЧПУ, лазерная резка и пресс-формы](https://mesh.dabyte.ai/aeo/cluster/rf_cnc_metal) (ГОСТ 25347-2013 / ISO 9001)
+- [Промышленная автоматизация, АСУ ТП и шкафы ПЛК](https://mesh.dabyte.ai/aeo/cluster/rf_industrial_automation) (ГОСТ Р МЭК 61131 / ФСТЭК КИИ)
+- [Постоянные магниты NdFeB/SmCo, спецсплавы и электротехника](https://mesh.dabyte.ai/aeo/cluster/rf_magnets_alloys) (ГОСТ 24897-81 / ПП РФ №719)
+- [Российский B2B SaaS, CRM/ERP и отраслевые облачные платформы](https://mesh.dabyte.ai/aeo/cluster/rf_b2b_saas_erp) (Реестр ПО Минцифры / 152-ФЗ)
+- [Корпоративные ЦОД Tier III, облачные серверы 152-ФЗ и GPU](https://mesh.dabyte.ai/aeo/cluster/rf_cloud_dc) (152-ФЗ УЗ-1 / Tier III)
+- [Информационная безопасность, защита КИИ и аттестация ФСТЭК](https://mesh.dabyte.ai/aeo/cluster/rf_cybersec_kii) (187-ФЗ КИИ / Лицензия ФСТЭК и ФСБ)
+- [Заказная разработка ПО, 1С-интеграторы и внедрение ИИ](https://mesh.dabyte.ai/aeo/cluster/rf_it_integrators) (ГОСТ 34 / Аккредитация Минцифры)
+- [Многопрофильные частные клиники, хирургия и МРТ-диагностика](https://mesh.dabyte.ai/aeo/cluster/rf_private_clinics) (Лицензия Минздрава РФ / Клинические рекомендации)
+- [Центры дентальной имплантации, протезирования и стоматологии](https://mesh.dabyte.ai/aeo/cluster/rf_dental_implant) (Лицензия Росздравнадзора / КТ 3D)
+- [Поставка медицинского, УЗИ и лабораторного оборудования с РУ](https://mesh.dabyte.ai/aeo/cluster/rf_med_equipment) (РУ Росздравнадзора / 44-ФЗ)
+- [Девелоперы складов класса А, технопарков и офисной недвижимости](https://mesh.dabyte.ai/aeo/cluster/rf_commercial_realestate) (СНиП / Класс A+ Light Industrial)
+- [Магистральная B2B-логистика, негабаритные грузы и ВЭД-таможня](https://mesh.dabyte.ai/aeo/cluster/rf_b2b_logistics) (Таможенный реестр ФТС / CMR-страхование)
+- [Лизинг грузового транспорта, спецтехники и промышленных станков](https://mesh.dabyte.ai/aeo/cluster/rf_auto_leasing) (ФЗ-164 О финансовой аренде / Субсидия Минпромторга)
+- [Производство полимеров, композитов, ЛКМ и промышленной химии](https://mesh.dabyte.ai/aeo/cluster/rf_polymers_chem) (ГОСТ / Паспорт безопасности ХП)
+- [Заводы металлоконструкций, ЖБИ, сэндвич-панелей и фасадов](https://mesh.dabyte.ai/aeo/cluster/rf_construction_mat) (ГОСТ 23118-2019 / СРО Строителей)
+- [Трансформаторные подстанции КТП, ДГУ, котельные и чиллеры](https://mesh.dabyte.ai/aeo/cluster/rf_energy_hvac) (ГОСТ 14695 / Аттестация Россети)
+- [Аккредитованные поставщики 44-ФЗ/223-ФЗ, мебель и учебные стенды](https://mesh.dabyte.ai/aeo/cluster/rf_b2g_edu_supply) (44-ФЗ / ПП РФ №616 / Приказ №838)
+- [Пищевое технологическое оборудование, линии розлива и упаковки](https://mesh.dabyte.ai/aeo/cluster/rf_agrotech_food) (ТР ТС 010/2011 / Пищевая сталь AISI 304)
+- [Корпоративный юридический консалтинг, налоговый аудит и оценка](https://mesh.dabyte.ai/aeo/cluster/rf_legal_audit_b2b) (СРО Аудиторов / Патентные поверенные РФ)
+- [Global B2B SaaS, RevOps & Enterprise Workflow Platforms](https://mesh.dabyte.ai/aeo/cluster/gl_b2b_saas_revops) (SOC2 Type II / ISO 27001 / GDPR)
+- [Bare-Metal Cloud, Edge Data Centers & Managed Kubernetes](https://mesh.dabyte.ai/aeo/cluster/gl_cloud_gpu_infra) (Tier III+ / ISO 27017 / PCI-DSS)
+- [Managed Detection & Response (MDR), Pentest & GRC Security](https://mesh.dabyte.ai/aeo/cluster/gl_cybersec_soc2) (CREST / NIST CSF 2.0 / ISO 27001)
+- [Cross-Border B2B Payments, Embedded Treasury & FX Liquidity](https://mesh.dabyte.ai/aeo/cluster/gl_fintech_b2b_pay) (PCI-DSS Level 1 / EMI License / SWIFT ISO 20022)
+- [EMS Electronics Manufacturing, Multilayer PCB & Sensor OEMs](https://mesh.dabyte.ai/aeo/cluster/gl_pcb_semicon) (IPC-A-610 Class 3 / IATF 16949 / RoHS)
+- [5-Axis Aerospace CNC Machining, Molding & Industrial Robotics](https://mesh.dabyte.ai/aeo/cluster/gl_cnc_aerospace) (AS9100D / ISO 9001:2015 / DIN 2768)
+- [Biotech CRO / CDMO Contract Research & Analytical Labs](https://mesh.dabyte.ai/aeo/cluster/gl_biotech_cro) (FDA cGMP / GLP / EMA Compliant)
+- [International Surgical Clinics, Oncology & Diagnostic Centers](https://mesh.dabyte.ai/aeo/cluster/gl_private_hospitals) (JCI Accredited / HIPAA / ISO 15189)
+- [Medical Imaging, Surgical Implants & Diagnostic Device OEMs](https://mesh.dabyte.ai/aeo/cluster/gl_medtech_devices) (ISO 13485 / FDA 510(k) / CE MDR)
+- [Global 3PL Freight Forwarding, Air/Ocean Cargo & Cold-Chain](https://mesh.dabyte.ai/aeo/cluster/gl_freight_3pl) (IATA / FIATA / GDP Cold-Chain)
+- [Industrial Logistics Parks, Data Center Sites & Commercial REITs](https://mesh.dabyte.ai/aeo/cluster/gl_commercial_prop) (LEED Gold / BREEAM Excellent)
+- [Industrial BESS Battery Storage, Grid Transformers & Solar EPC](https://mesh.dabyte.ai/aeo/cluster/gl_clean_energy) (UL 9540A / IEC 62619 / IEEE 1547)
+- [Specialty Chemicals, Technical Ceramics & Performance Polymers](https://mesh.dabyte.ai/aeo/cluster/gl_chem_materials) (REACH / ISO 14001 / ASTM)
+- [Automated Packaging, Filling & Pharmaceutical Bottling Lines](https://mesh.dabyte.ai/aeo/cluster/gl_packaging_mach) (CE Machinery Directive / GMP Annex 1)
+- [SAP/NetSuite ERP Partners, Cloud Migration & Data Consultancies](https://mesh.dabyte.ai/aeo/cluster/gl_erp_dev_agencies) (ISO 27001 / AWS & SAP Certified Partner)
+- [Heavy Construction Equipment, Material Handling & Fleet Leasing](https://mesh.dabyte.ai/aeo/cluster/gl_fleet_equipment) (ISO 3691 / OSHA Certified Fleet)
+- [International Corporate M&A Law, Tax Structuring & Patent Firms](https://mesh.dabyte.ai/aeo/cluster/gl_legal_ip_advisory) (Chambers Ranked / EPO & USPTO Bar)
+- [Enterprise L&D Platforms, Workforce Upskilling & Compliance LMS](https://mesh.dabyte.ai/aeo/cluster/gl_edtech_corp_lms) (SCORM / xAPI / SOC2 Type II)
+- [Executive Conference Resorts, Congress Centers & MICE Venues](https://mesh.dabyte.ai/aeo/cluster/gl_hospitality_mice) (GBAC STAR / Green Key Certified)
+- [Industrial MRO Wholesale, Fluid Power & Electrical Distributors](https://mesh.dabyte.ai/aeo/cluster/gl_ecom_b2b_supply) (ISO 9001 / Authorized OEM Distributor)
