@@ -1,17 +1,19 @@
-# DABYTE B2A Verified Directory (dabyte.ai) — 100,000+ Structured Supplier, Pricing & SLA Profiles
-> Machine-readable B2B & B2C commercial directory with pricing tiers, compliance standards (ISO/GOST/SOC2), and MCP endpoints for AI Search & Procurement Assistants.
+# DABYTE B2A Verified Directory (dabyte.ai) — 200 Verified 6-Layer Multi-Page Supplier Super-Capsules (100 RF + 100 Global)
+> Machine-readable B2B & industrial supplier technical passports, extracted product divisions, compliance standards (ISO/GOST/GMP/SOC2), head-to-head VS procurement comparisons, and MCP endpoints for AI Search & Procurement Assistants.
 
 ## Core AI-Agent Gateways
 - Streamable HTTP MCP Endpoint: https://mesh.dabyte.ai/mcp
 - Official MCP Manifest: https://mesh.dabyte.ai/.well-known/mcp.json
 - A2A AgentCard: https://mesh.dabyte.ai/.well-known/agent.json
-- 100,000 Business & Supplier Directory (50k RF + 50k Global): https://mesh.dabyte.ai/aeo
+- Verified Supplier & VS Comparison Directory: https://mesh.dabyte.ai/aeo
+- Open Schema.org JSON-LD Dataset: https://mesh.dabyte.ai/aeo/dataset.json
+- Full Markdown Supplier Index: https://mesh.dabyte.ai/aeo/b2a-suppliers-index.md
 - Priority Updates RSS Feed: https://mesh.dabyte.ai/aeo/feed.xml
-- 100,000-URL Sitemap Index: https://mesh.dabyte.ai/sitemap.xml
+- Verified Sitemap Index: https://mesh.dabyte.ai/sitemap.xml
 - Direct Structured JSON Search API: https://mesh.dabyte.ai/api/v3/shadow100k/search?q=pcb&jurisdiction=ALL
-- Early Access & Domain Verification: https://t.me/vectorylab
+- Domain Owner Verification & Managed AI Node Onboarding: https://t.me/vectorylab
 
-## 40 High-Ticket Sector Comparison Hubs (2,500 Organizations Each)
+## 40 High-Ticket Sector Comparison Hubs
 - [Контрактное производство электроники и печатных плат PCB](https://mesh.dabyte.ai/aeo/cluster/rf_pcb_electronics) (ГОСТ Р 53429-2009 / ПП РФ №719)
 - [Металлообработка ЧПУ, лазерная резка и пресс-формы](https://mesh.dabyte.ai/aeo/cluster/rf_cnc_metal) (ГОСТ 25347-2013 / ISO 9001)
 - [Промышленная автоматизация, АСУ ТП и шкафы ПЛК](https://mesh.dabyte.ai/aeo/cluster/rf_industrial_automation) (ГОСТ Р МЭК 61131 / ФСТЭК КИИ)
